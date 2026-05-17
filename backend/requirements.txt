@@ -1,7 +1,7 @@
 # FastAPI and server
 fastapi==0.109.2
 uvicorn[standard]==0.27.1
-python-multipart==0.0.9
+python-multipart==0.0.22
 
 # Database
 sqlalchemy[asyncio]==2.0.25
@@ -9,7 +9,7 @@ asyncpg==0.29.0
 alembic==1.13.1
 
 # Authentication
-python-jose[cryptography]==3.3.0
+python-jose[cryptography]==3.4.0
 passlib[bcrypt]==1.7.4
 # passlib 1.7.4 is not compatible with newer bcrypt releases (4+/5+).
 # Pin bcrypt to a compatible version to avoid runtime failures in hashing.
